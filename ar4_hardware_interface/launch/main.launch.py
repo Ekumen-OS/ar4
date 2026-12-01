@@ -41,7 +41,7 @@ def generate_launch_description():
             include_gripper,
         ]
     )
-    robot_description = {"robot_description": ParameterValue(robot_description_content)}
+    robot_description = {"robot_description": ParameterValue(robot_description_content, value_type=str)}
 
     joint_controllers_cfg = PathJoinSubstitution(
         [FindPackageShare("ar4_moveit_config"), "config", "ros2_controllers.yaml"]
